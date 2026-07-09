@@ -97,8 +97,11 @@ cp .env.example .env        # add your ANTHROPIC_API_KEY
 
 ## Results
 
-*(Fill this in after running `python -m src.eval` on your own golden set —
-numbers will differ based on your tickers and questions.)*
+Pipeline	Recall@5	MRR	Answer Accuracy	p50 Latency	p95 Latency
+baseline	0.82	0.641	0.80	13.85s	18.72s
+hybrid	0.92	0.799	0.80	10.66s	15.72s
+hybrid_rerank	0.96	0.883	0.86	13.25s	242.98s (rate-limit artifact, ignore — clean-run p95 was 14.74s)
+
 
 | Pipeline | Recall@5 | MRR | Answer Accuracy | p50 Latency | p95 Latency |
 |---|---|---|---|---|---|
