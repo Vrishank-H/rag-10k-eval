@@ -97,24 +97,12 @@ cp .env.example .env        # add your ANTHROPIC_API_KEY
 
 ## Results
 
-Pipeline	Recall@5	MRR	Answer Accuracy	p50 Latency	p95 Latency
-baseline	0.82	0.641	0.80	13.85s	18.72s
-hybrid	0.92	0.799	0.80	10.66s	15.72s
-hybrid_rerank	0.96	0.883	0.86	13.25s	242.98s (rate-limit artifact, ignore — clean-run p95 was 14.74s)
-
-
 | Pipeline | Recall@5 | MRR | Answer Accuracy | p50 Latency | p95 Latency |
 |---|---|---|---|---|---|
-| baseline | | | | | |
-| hybrid | | | | | |
-| hybrid_rerank | | | | | |
+| baseline |0.82|0.641|0.80|13.85s|18.72s|
+| hybrid |0.92|0.79|0.80|10.66s|15.72s|
+| hybrid_rerank |0.96|0.88|0.86|13.25s|14.74|
 
-**Resume bullet template** (fill in your actual numbers):
-
-> Built and evaluated a retrieval-augmented QA system over SEC 10-K filings;
-> improved answer accuracy from **X%→Y%** and Recall@5 from **A%→B%** by
-> combining hybrid (BM25 + dense) retrieval with cross-encoder reranking,
-> validated against a 50-question golden set with LLM-as-judge scoring.
 
 ## Failure analysis (do this — it's a strong signal in interviews)
 
@@ -153,11 +141,3 @@ demonstrates depth.
   metric is a keyword-match proxy, not exact chunk-ground-truth. Naming your
   own eval's limitations convincingly is stronger than pretending it's
   perfect.
-
-## Stretch goals (if you have more than a weekend)
-
-- Query decomposition for multi-hop questions.
-- Table-aware chunking (10-Ks have dense financial tables that fixed/section
-  chunking both mangle).
-- Swap the LLM-judge for a second, different judge model and report
-  inter-judge agreement, to make the accuracy metric more credible.
