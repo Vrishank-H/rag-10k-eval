@@ -1,0 +1,10 @@
+data/raw/
+data/processed/
+data/chroma/
+.env
+__pycache__/
+*.pyc
+eval/results/*.csv
+eval/golden_candidates.jsonl
+venv/
+.venv/

@@ -1,0 +1,5 @@
+{"id": "seed-1", "question": "TODO: e.g. What was Apple's total net sales in its most recent fiscal year?", "answer": "TODO: fill in from the actual downloaded filing", "source": "AAPL", "answer_keywords": ["TODO", "exact phrase from filing"]}
+{"id": "seed-2", "question": "TODO: e.g. What percentage of Microsoft's revenue came from its Intelligent Cloud segment?", "answer": "TODO", "source": "MSFT", "answer_keywords": ["TODO"]}
+{"id": "seed-3", "question": "TODO: e.g. What risk factor does Tesla cite related to raw material supply?", "answer": "TODO", "source": "TSLA", "answer_keywords": ["TODO"]}
+{"id": "seed-4", "question": "TODO: e.g. Who is Amazon's CEO as listed in the filing?", "answer": "TODO", "source": "AMZN", "answer_keywords": ["TODO"]}
+{"id": "seed-5", "question": "TODO: e.g. What was NVIDIA's R&D expense in the most recent fiscal year?", "answer": "TODO", "source": "NVDA", "answer_keywords": ["TODO"]}

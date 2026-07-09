@@ -1,0 +1,10 @@
+sentence-transformers
+chromadb
+rank_bm25
+anthropic
+streamlit
+sec-edgar-downloader
+beautifulsoup4
+python-dotenv
+pandas
+tqdm
